@@ -1,0 +1,9 @@
+project: savantenvs/rose
+target: rose-jvm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rose-jvm/testsuite
+cmds:
+  - cmd: /mayhem/rose-jvm-fuzzer
+    libfuzzer: true
+    timeout: 10

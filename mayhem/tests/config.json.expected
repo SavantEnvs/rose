@@ -1,0 +1,31 @@
+$ : map[2]
+$.functions : seq[2]
+$.functions[0] : map[3]
+$.functions[0].address = "4198400"
+$.functions[0].may-return = "true"
+$.functions[0].name = "main"
+$.functions[1] : map[3]
+$.functions[1].address = "4198912"
+$.functions[1].name = "helper"
+$.functions[1].size = "-16"
+$.settings : map[3]
+$.settings.empty : none
+$.settings.ratio = "0.25"
+$.settings.tags : seq[2]
+$.settings.tags[0] = "x"
+$.settings.tags[1] = "y"
+--- serialized
+functions: 
+  - address: 4198400
+    may-return: true
+    name: main
+  - address: 4198912
+    name: helper
+    size: "-16"
+settings: 
+  ratio: 0.25
+  tags: 
+    - x
+    - y
+
+exit=0

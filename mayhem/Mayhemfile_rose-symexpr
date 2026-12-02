@@ -1,0 +1,9 @@
+project: savantenvs/rose
+target: rose-symexpr
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rose-symexpr/testsuite
+cmds:
+  - cmd: /mayhem/rose-symexpr-fuzzer
+    libfuzzer: true
+    timeout: 10
