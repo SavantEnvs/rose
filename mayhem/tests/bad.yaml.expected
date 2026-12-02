@@ -1,0 +1,6 @@
+$ : map[1]
+$.key = "[unterminated - : : ""
+--- serialized
+key: "[unterminated - : : \""
+
+exit=0

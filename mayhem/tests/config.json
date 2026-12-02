@@ -1,0 +1,3 @@
+{"functions": [{"address": 4198400, "name": "main", "may-return": true},
+               {"address": 4198912, "name": "helper", "size": -16}],
+ "settings": {"ratio": 0.25, "tags": ["x", "y"], "empty": null}}
